@@ -1,0 +1,3 @@
+Git and GitHub lab — upload test file.
+Created for the Hands-On Lab: GitHub Sign Up and Create Repo (section 4: Upload and commit a file).
+Repository: naroelwakel-dot/testrepo
